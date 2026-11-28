@@ -34,7 +34,7 @@ Each demo is a single HTML file: it opens in any browser, with nothing to instal
 
 1. Choose the scenario with the **A** or **B** keys at the top of the panel.
 2. To simulate the loss of signal, tick **"Loss of signal at T+50 h, with no recovery"**.
-3. Press **"Play"**. The simulation starts at T+0 and the frames arrive one at a time, as on the ground. Each frame is 1 hour of mission and lasts 0.3 seconds on screen, plus 0.8 seconds when the 3 tones play.
+3. Press **"Play"**. The simulation starts at T+0 and the frames arrive one at a time, as on the ground. Each frame is 1 hour of mission: the counter next to the controls shows the time, for example "T+36 h".
 
 Browsers let a page play sound only after a click, so the sounds start after "Play" is pressed.
 
@@ -46,30 +46,30 @@ Browsers let a page play sound only after a click, so the sounds start after "Pl
 
 ## Scenario A: wheels of Robot 2 and link of the module
 
-| Mission time | Seconds after "Play" | Sound | Cause |
-|---|---|---|---|
-| T+42 h | ≈ 13 s | 3 tones | Robot 2, D1 wheel motor current beyond B2: the robot stops and goes into safe mode |
-| T+43 h | ≈ 14 s | 3 tones | Module, D1 relay margin beyond B2: the combination "Link of the module" becomes real (class 3). The module takes the screen and Robot 2 is queued |
-| T+44 h | ≈ 15 s | 3 tones | Module, D2 packets lost beyond B2 |
-| after T+50 h | ≈ 18 s | long tone | Loss of signal, at the first frame that does not arrive (only with the box ticked) |
+| Mission time | Sound | Cause |
+|---|---|---|
+| T+42 h | 3 tones | Robot 2, D1 wheel motor current beyond B2: the robot stops and goes into safe mode |
+| T+43 h | 3 tones | Module, D1 relay margin beyond B2: the combination "Link of the module" becomes real (class 3). The module takes the screen and Robot 2 is queued |
+| T+44 h | 3 tones | Module, D2 packets lost beyond B2 |
+| after T+50 h | long tone | Loss of signal, at the first frame that does not arrive (only with the box ticked) |
 
 Before T+42 h the demo is silent.
 
 ## Scenario B: dust storm, energy of the module (class 4)
 
-| Mission time | Seconds after "Play" | Sound | Cause |
-|---|---|---|---|
-| T+36 h | ≈ 11 s | 3 tones | Module, A3 battery charge beyond B2 with A4 beyond B1: the combination "Energy of the module" is complete. It is a real no return of class 4: no way home |
-| T+41 h | ≈ 13.4 s | 3 tones | Module, A4 solar array power beyond B2 |
-| T+42 h | ≈ 14.5 s | 3 tones | Robot 2, D1 wheel motor current beyond B2: the robot stops and is queued |
-| T+44 h | ≈ 16 s | 3 tones | Module, A6 dust on arrays beyond B2 |
-| T+50 h | ≈ 18.5 s | 3 tones | Robot 1, E6 camera visibility beyond B2. The atmospheric opacity confirms the fall: it is real, and the robot is queued |
-| after T+50 h | ≈ 19.6 s | long tone | Loss of signal (only with the box ticked) |
-| T+55 h | ≈ 21 s | 3 tones | Module, F4 dust opacity beyond B2 (only without the loss of signal) |
+| Mission time | Sound | Cause |
+|---|---|---|
+| T+36 h | 3 tones | Module, A3 battery charge beyond B2 with A4 beyond B1: the combination "Energy of the module" is complete. It is a real no return of class 4: no way home |
+| T+41 h | 3 tones | Module, A4 solar array power beyond B2 |
+| T+42 h | 3 tones | Robot 2, D1 wheel motor current beyond B2: the robot stops and is queued |
+| T+44 h | 3 tones | Module, A6 dust on arrays beyond B2 |
+| T+50 h | 3 tones | Robot 1, E6 camera visibility beyond B2. The atmospheric opacity confirms the fall: it is real, and the robot is queued |
+| after T+50 h | long tone | Loss of signal (only with the box ticked) |
+| T+55 h | 3 tones | Module, F4 dust opacity beyond B2 (only without the loss of signal) |
 
 Before T+36 h the demo is silent.
 
-The seconds were measured in a browser and can vary by a few tenths from one computer to another. The sound always starts at the same instant the colour appears in the grid: after the 3 tones the simulation waits 0.8 s, so the following frames arrive a little later than 0.3 s per mission hour.
+The mission time is the one shown by the counter in the demo ("Frame … · T+… h"). The sound starts at the same instant the colour appears in the grid.
 
 ## The log file
 

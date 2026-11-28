@@ -34,7 +34,7 @@ Ogni demo è un unico file HTML: si apre con qualsiasi browser, senza installare
 
 1. Scegli lo scenario con i tasti **A** o **B** in cima al pannello.
 2. Se vuoi simulare la perdita del segnale, spunta **«Perdita del segnale a T+50 h, senza ripristino»**.
-3. Premi **«Avvia»**. La simulazione parte da T+0 e i fotogrammi arrivano uno alla volta, come a terra. Ogni fotogramma corrisponde a 1 ora di missione e scorre in 0,3 secondi, più 0,8 secondi quando suonano i 3 toni.
+3. Premi **«Avvia»**. La simulazione parte da T+0 e i fotogrammi arrivano uno alla volta, come a terra. Ogni fotogramma corrisponde a 1 ora di missione: il contatore accanto ai comandi segna l'ora, per esempio «T+36 h».
 
 I browser fanno suonare una pagina solo dopo un clic dell'utente, perciò i suoni partono dopo la pressione di «Avvia».
 
@@ -46,30 +46,30 @@ I browser fanno suonare una pagina solo dopo un clic dell'utente, perciò i suon
 
 ## Scenario A: ruote del Robot 2 e collegamento del modulo
 
-| Ora di missione | Secondi dopo «Avvia» | Suono | Causa |
-|---|---|---|---|
-| T+42 h | ≈ 13 s | 3 toni | Robot 2, D1 corrente motori ruote oltre B2: il robot si ferma e va in sicurezza |
-| T+43 h | ≈ 14 s | 3 toni | Modulo, D1 margine relay oltre B2: la combinazione «Collegamento del modulo» diventa vera (classe 3). Il modulo prende lo schermo e il Robot 2 va in coda |
-| T+44 h | ≈ 15 s | 3 toni | Modulo, D2 pacchetti persi oltre B2 |
-| dopo T+50 h | ≈ 18 s | tono lungo | Perdita del segnale, al primo fotogramma che non arriva (solo con la casella spuntata) |
+| Ora di missione | Suono | Causa |
+|---|---|---|
+| T+42 h | 3 toni | Robot 2, D1 corrente motori ruote oltre B2: il robot si ferma e va in sicurezza |
+| T+43 h | 3 toni | Modulo, D1 margine relay oltre B2: la combinazione «Collegamento del modulo» diventa vera (classe 3). Il modulo prende lo schermo e il Robot 2 va in coda |
+| T+44 h | 3 toni | Modulo, D2 pacchetti persi oltre B2 |
+| dopo T+50 h | tono lungo | Perdita del segnale, al primo fotogramma che non arriva (solo con la casella spuntata) |
 
 Prima di T+42 h la demo resta in silenzio.
 
 ## Scenario B: tempesta di polvere, energia del modulo (classe 4)
 
-| Ora di missione | Secondi dopo «Avvia» | Suono | Causa |
-|---|---|---|---|
-| T+36 h | ≈ 11 s | 3 toni | Modulo, A3 carica batteria oltre B2 con A4 oltre B1: la combinazione «Energia del modulo» è completa. È un non ritorno vero di classe 4: nessun ritorno a casa |
-| T+41 h | ≈ 13,4 s | 3 toni | Modulo, A4 potenza pannelli oltre B2 |
-| T+42 h | ≈ 14,5 s | 3 toni | Robot 2, D1 corrente motori ruote oltre B2: il robot si ferma e va in coda |
-| T+44 h | ≈ 16 s | 3 toni | Modulo, A6 polvere sui pannelli oltre B2 |
-| T+50 h | ≈ 18,5 s | 3 toni | Robot 1, E6 visibilità camere oltre B2. L'opacità dell'atmosfera conferma il calo: è reale, il robot va in coda |
-| dopo T+50 h | ≈ 19,6 s | tono lungo | Perdita del segnale (solo con la casella spuntata) |
-| T+55 h | ≈ 21 s | 3 toni | Modulo, F4 opacità polvere oltre B2 (solo senza perdita del segnale) |
+| Ora di missione | Suono | Causa |
+|---|---|---|
+| T+36 h | 3 toni | Modulo, A3 carica batteria oltre B2 con A4 oltre B1: la combinazione «Energia del modulo» è completa. È un non ritorno vero di classe 4: nessun ritorno a casa |
+| T+41 h | 3 toni | Modulo, A4 potenza pannelli oltre B2 |
+| T+42 h | 3 toni | Robot 2, D1 corrente motori ruote oltre B2: il robot si ferma e va in coda |
+| T+44 h | 3 toni | Modulo, A6 polvere sui pannelli oltre B2 |
+| T+50 h | 3 toni | Robot 1, E6 visibilità camere oltre B2. L'opacità dell'atmosfera conferma il calo: è reale, il robot va in coda |
+| dopo T+50 h | tono lungo | Perdita del segnale (solo con la casella spuntata) |
+| T+55 h | 3 toni | Modulo, F4 opacità polvere oltre B2 (solo senza perdita del segnale) |
 
 Prima di T+36 h la demo resta in silenzio.
 
-I secondi sono quelli misurati in un browser e possono variare di qualche decimo da un computer all'altro. Il suono parte sempre nello stesso istante in cui il colore compare sulla griglia: dopo i 3 toni la simulazione aspetta 0,8 s, perciò i fotogrammi seguenti arrivano un po' più tardi rispetto a 0,3 s per ora di missione.
+L'ora di missione è quella del contatore nella demo («Fotogramma … · T+… h»). Il suono parte nello stesso istante in cui il colore compare sulla griglia.
 
 ## Il file di log
 
