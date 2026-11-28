@@ -18,16 +18,16 @@ Il superamento della soglia B1 non suona: si vede solo come colore nella griglia
 > **Nomi, valori e scenari sono inventati e dichiarati**, solo per provare il metodo.
 
 ## Le demo
-
-| Lingua | File |
+| Lingua | Demo |
 |---|---|
-| Italiano | [`index.html`](index.html) |
-| Inglese | [`en.html`](en.html) |
+| Italiano | [Apri la demo italiana](https://rodolfoberretti-hub.github.io/alert-sonori-log-grafici/) |
+| Inglese | [Apri la demo inglese](https://rodolfoberretti-hub.github.io/alert-sonori-log-grafici/en.html) |
+
 
 Ogni demo è un unico file HTML: si apre con qualsiasi browser, senza installare programmi. Con GitHub Pages attivo, le demo sono raggiungibili a questi indirizzi:
 
-- italiano: `https://<nome-utente>.github.io/<nome-repository>/`
-- inglese: `https://<nome-utente>.github.io/<nome-repository>/en.html`
+- italiano: https://rodolfoberretti-hub.github.io/alert-sonori-log-grafici/
+- inglese: https://rodolfoberretti-hub.github.io/alert-sonori-log-grafici/en.html
 
 ## Come si usa
 
