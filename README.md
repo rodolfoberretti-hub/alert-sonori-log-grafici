@@ -20,13 +20,14 @@ Il superamento della soglia B1 non suona: si vede solo come colore nella griglia
 ## Le demo
 | Lingua | Demo |
 |---|---|
-| Italiano | [Apri la demo italiana](https://rodolfoberretti-hub.github.io/alert-sonori-log-grafici/) |
+| Italiano | [Apri la demo italiana](https://rodolfoberretti-hub.github.io/alert-sonori-log-grafici/it.html) |
 | Inglese | [Apri la demo inglese](https://rodolfoberretti-hub.github.io/alert-sonori-log-grafici/en.html) |
 
 
-Ogni demo è un unico file HTML: si apre con qualsiasi browser, senza installare programmi. Con GitHub Pages attivo, le demo sono raggiungibili a questi indirizzi:
+Ogni demo è un unico file HTML: si apre con qualsiasi browser, senza installare programmi. Le demo si aprono direttamente da questi indirizzi:
 
-- italiano: https://rodolfoberretti-hub.github.io/alert-sonori-log-grafici/
+- pagina d'ingresso, con tutte e due le demo: https://rodolfoberretti-hub.github.io/alert-sonori-log-grafici/
+- italiano: https://rodolfoberretti-hub.github.io/alert-sonori-log-grafici/it.html
 - inglese: https://rodolfoberretti-hub.github.io/alert-sonori-log-grafici/en.html
 
 ## Come si usa
@@ -81,8 +82,10 @@ Il tasto **«Memorizza il file di log»** salva tutta la sequenza in due file:
 
 Questa demo aggiunge gli alert sonori al lavoro:
 
-- *File di log grafici multipli per più sistemi complessi indipendenti a gestione autonoma* (italiano), DOI [10.5281/zenodo.24398663](https://doi.org/10.5281/zenodo.24398663)
-- *Multiple graphical log files for several independent, autonomously managed complex systems* (inglese), DOI [10.5281/zenodo.24399196](https://doi.org/10.5281/zenodo.24399196)
+- *File di log grafici multipli per più sistemi complessi indipendenti a gestione autonoma* (italiano), DOI [10.5281/zenodo.24476255](https://doi.org/10.5281/zenodo.24476255)
+- *Multiple graphical log files for several independent, autonomously managed complex systems* (inglese), DOI [10.5281/zenodo.24477890](https://doi.org/10.5281/zenodo.24477890)
+
+Schema circolare: italiano DOI [10.5281/zenodo.24398663](https://doi.org/10.5281/zenodo.24398663), inglese DOI [10.5281/zenodo.24399196](https://doi.org/10.5281/zenodo.24399196). Brevetto 1183052: DOI [10.5281/zenodo.18519910](https://doi.org/10.5281/zenodo.18519910).
 
 ## Licenza e citazione
 
@@ -95,6 +98,6 @@ Questo progetto, compresi il metodo, gli schemi grafici, il codice sorgente e la
 
 Chi usa questo metodo, lo schema grafico o il codice in ricerche, prototipi o pubblicazioni è pregato di citare l'autore e i DOI permanenti di Zenodo:
 
-> **Berretti, R. (2026).** *File di log grafici multipli per più sistemi complessi indipendenti a gestione autonoma.* Zenodo. DOI: [`10.5281/zenodo.24398663`](https://doi.org/10.5281/zenodo.24398663) (italiano) · Versione inglese: *Multiple graphical log files for several independent, autonomously managed complex systems*, DOI: [`10.5281/zenodo.24399196`](https://doi.org/10.5281/zenodo.24399196) — ORCID: [`0009-0008-3313-1951`](https://orcid.org/0009-0008-3313-1951)
+> **Berretti, R. (2026).** *File di log grafici multipli per più sistemi complessi indipendenti a gestione autonoma.* Zenodo. DOI: [`10.5281/zenodo.24476255`](https://doi.org/10.5281/zenodo.24476255) (italiano) · Versione inglese: *Multiple graphical log files for several independent, autonomously managed complex systems*, DOI: [`10.5281/zenodo.24477890`](https://doi.org/10.5281/zenodo.24477890) — ORCID: [`0009-0008-3313-1951`](https://orcid.org/0009-0008-3313-1951)
 >
 > Demo: *Alert sonori in file di log grafici per sistemi autonomi complessi* — Spedizione su Marte: griglie di controllo, fotogramma codificato, decisioni autonome e alert sonori.
