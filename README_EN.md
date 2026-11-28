@@ -1,0 +1,100 @@
+# Sound alerts in graphic log files for complex autonomous systems
+
+**Author:** Rodolfo Berretti · ORCID [0009-0008-3313-1951](https://orcid.org/0009-0008-3313-1951)
+
+**Italian version of this page:** [README.md](README.md)
+
+Demonstration software of a graphic log file for complex autonomous systems. The ground base uses it to verify from outside the decisions taken on board. The example is a mission to Mars: a descent module and three robots, 144 parameters on 4 pages of 6 areas × 6 parameters.
+
+This version adds **sound alerts**. There are only two, easy to tell apart by ear, because they mark serious failures:
+
+| Sound | When it plays |
+|---|---|
+| **3 high tones** (880 Hz, 0.2 s each) | a parameter crosses the B2 threshold |
+| **long low tone** (220 Hz, 5 s) | the signal between the lander and Earth is lost |
+
+Crossing the B1 threshold makes no sound: it shows only as a colour in the grid.
+
+> **Names, values and scenarios are invented and declared**, only to test the method.
+
+## The demos
+
+| Language | File |
+|---|---|
+| Italian | [`index.html`](index.html) |
+| English | [`en.html`](en.html) |
+
+Each demo is a single HTML file: it opens in any browser, with nothing to install. With GitHub Pages turned on, the demos are at these addresses:
+
+- Italian: `https://<user-name>.github.io/<repository-name>/`
+- English: `https://<user-name>.github.io/<repository-name>/en.html`
+
+## How to use it
+
+1. Choose the scenario with the **A** or **B** keys at the top of the panel.
+2. To simulate the loss of signal, tick **"Loss of signal at T+50 h, with no recovery"**.
+3. Press **"Play"**. The simulation starts at T+0 and the frames arrive one at a time, as on the ground. Each frame is 1 hour of mission and lasts 0.3 seconds on screen, plus 0.8 seconds when the 3 tones play.
+
+Browsers let a page play sound only after a click, so the sounds start after "Play" is pressed.
+
+**Sound controls:**
+
+- The **«Listen»** keys play the two sounds before the simulation, so the reader learns to recognise them.
+- Sound and colour arrive together. While the 3 tones play, the next frame waits for them to end (0.8 s): each sound starts at the instant its colour appears, and two sounds never overlap.
+- The sound playing stops in four ways: "Acknowledge", "Pause", unticking "Sound" or pressing a «Listen» key again.
+
+## Scenario A: wheels of Robot 2 and link of the module
+
+| Mission time | Seconds after "Play" | Sound | Cause |
+|---|---|---|---|
+| T+42 h | ≈ 13 s | 3 tones | Robot 2, D1 wheel motor current beyond B2: the robot stops and goes into safe mode |
+| T+43 h | ≈ 14 s | 3 tones | Module, D1 relay margin beyond B2: the combination "Link of the module" becomes real (class 3). The module takes the screen and Robot 2 is queued |
+| T+44 h | ≈ 15 s | 3 tones | Module, D2 packets lost beyond B2 |
+| after T+50 h | ≈ 18 s | long tone | Loss of signal, at the first frame that does not arrive (only with the box ticked) |
+
+Before T+42 h the demo is silent.
+
+## Scenario B: dust storm, energy of the module (class 4)
+
+| Mission time | Seconds after "Play" | Sound | Cause |
+|---|---|---|---|
+| T+36 h | ≈ 11 s | 3 tones | Module, A3 battery charge beyond B2 with A4 beyond B1: the combination "Energy of the module" is complete. It is a real no return of class 4: no way home |
+| T+41 h | ≈ 13.4 s | 3 tones | Module, A4 solar array power beyond B2 |
+| T+42 h | ≈ 14.5 s | 3 tones | Robot 2, D1 wheel motor current beyond B2: the robot stops and is queued |
+| T+44 h | ≈ 16 s | 3 tones | Module, A6 dust on arrays beyond B2 |
+| T+50 h | ≈ 18.5 s | 3 tones | Robot 1, E6 camera visibility beyond B2. The atmospheric opacity confirms the fall: it is real, and the robot is queued |
+| after T+50 h | ≈ 19.6 s | long tone | Loss of signal (only with the box ticked) |
+| T+55 h | ≈ 21 s | 3 tones | Module, F4 dust opacity beyond B2 (only without the loss of signal) |
+
+Before T+36 h the demo is silent.
+
+The seconds were measured in a browser and can vary by a few tenths from one computer to another. The sound always starts at the same instant the colour appears in the grid: after the 3 tones the simulation waits 0.8 s, so the following frames arrive a little later than 0.3 s per mission hour.
+
+## The log file
+
+The **"Store the log file"** key saves the whole sequence in two files:
+
+- an HTML file that opens in any browser: for each frame it holds the summary band, the four grids, the table of on-board values, the time, the coded frame (9 bits per parameter) and the SHA-256 fingerprint of its data;
+- a JSON file with the same data.
+
+## Reference publications
+
+This demo adds sound alerts to the work:
+
+- *Multiple graphical log files for several independent, autonomously managed complex systems* (English), DOI [10.5281/zenodo.24399196](https://doi.org/10.5281/zenodo.24399196)
+- *File di log grafici multipli per più sistemi complessi indipendenti a gestione autonoma* (Italian), DOI [10.5281/zenodo.24398663](https://doi.org/10.5281/zenodo.24398663)
+
+## License and Citation
+
+This project, including the methodology, visual layouts, source code and accompanying documentation, is openly released for the benefit of the scientific, engineering and educational communities.
+
+* **Methodology, layouts and documentation:** licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You are free to share, study and adapt the material for any purpose, provided appropriate credit is given to the author.
+* **Source code (HTML / JavaScript):** licensed under the [MIT License](https://opensource.org/license/mit), full text in the [`LICENSE`](LICENSE) file. Permission is granted to use, copy, modify and integrate the code into other systems, provided the original copyright notice is retained.
+
+### How to cite this work
+
+If you use this methodology, visual scheme or source code in research, prototypes or publications, please cite the author and the permanent Zenodo DOIs:
+
+> **Berretti, R. (2026).** *Multiple graphical log files for several independent, autonomously managed complex systems.* Zenodo. DOI: [`10.5281/zenodo.24399196`](https://doi.org/10.5281/zenodo.24399196) (English) · Italian version: *File di log grafici multipli per più sistemi complessi indipendenti a gestione autonoma*, DOI: [`10.5281/zenodo.24398663`](https://doi.org/10.5281/zenodo.24398663) — ORCID: [`0009-0008-3313-1951`](https://orcid.org/0009-0008-3313-1951)
+>
+> Demo: *Sound alerts in graphic log files for complex autonomous systems* — Mars expedition: control grids, coded frame, autonomous decisions and sound alerts.
