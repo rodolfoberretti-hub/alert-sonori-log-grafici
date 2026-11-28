@@ -19,15 +19,15 @@ Crossing the B1 threshold makes no sound: it shows only as a colour in the grid.
 
 ## The demos
 
-| Language | File |
+| Language | Demo |
 |---|---|
-| Italian | [`index.html`](index.html) |
-| English | [`en.html`](en.html) |
+| Italian | [Open the Italian demo](https://rodolfoberretti-hub.github.io/alert-sonori-log-grafici/) |
+| English | [Open the English demo](https://rodolfoberretti-hub.github.io/alert-sonori-log-grafici/en.html) |
 
 Each demo is a single HTML file: it opens in any browser, with nothing to install. With GitHub Pages turned on, the demos are at these addresses:
 
-- Italian: `https://<user-name>.github.io/<repository-name>/`
-- English: `https://<user-name>.github.io/<repository-name>/en.html`
+- Italian: https://rodolfoberretti-hub.github.io/alert-sonori-log-grafici/
+- English: https://rodolfoberretti-hub.github.io/alert-sonori-log-grafici/en.html
 
 ## How to use it
 
