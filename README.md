@@ -44,6 +44,19 @@ I browser fanno suonare una pagina solo dopo un clic dell'utente, perciò i suon
 - Suono e colore arrivano insieme. Quando suonano i 3 toni, il fotogramma successivo aspetta che finiscano (0,8 s): ogni suono parte nell'istante in cui compare il suo colore, e due suoni non si sovrappongono mai.
 - Il suono in corso si spegne in quattro modi: «Presa visione», «Pausa», togliendo la casella «Suono» oppure ripremendo un tasto «Ascolta».
 
+## Le classi di gravità
+
+Ogni area del sistema ha una **classe**, cioè la gravità della conseguenza se un suo parametro supera B2. Le classi si decidono in progettazione, ragionando come chi è a bordo e vuole prima di tutto salvarsi e tornare a casa.
+
+| Classe | Conseguenza | Aree della demo |
+|---|---|---|
+| **4** | perdita della navetta, nessun ritorno a casa | modulo di discesa: energia, termico, assetto e struttura, calcolo |
+| **3** | perdita del collegamento con la Terra | modulo di discesa: comunicazioni |
+| **2** | perdita di un robot | robot: energia, termico, mobilità, navigazione, comunicazioni e calcolo |
+| **1** | perdita di dati scientifici | strumenti del modulo; braccio e strumenti dei robot |
+
+La classe decide l'ordine delle emergenze: se due arrivano insieme, prima si apre quella di classe più alta, e una di classe 4 toglie subito lo schermo a una di classe inferiore. Un **non ritorno vero** è una combinazione di parametri vitali, prevista in progettazione, tutta oltre le soglie: per esempio, nello scenario B, la carica della batteria del modulo oltre B2 insieme alla potenza dei pannelli oltre B1.
+
 ## Scenario A: ruote del Robot 2 e collegamento del modulo
 
 | Ora di missione | Suono | Causa |

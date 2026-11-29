@@ -44,6 +44,19 @@ Browsers let a page play sound only after a click, so the sounds start after "Pl
 - Sound and colour arrive together. While the 3 tones play, the next frame waits for them to end (0.8 s): each sound starts at the instant its colour appears, and two sounds never overlap.
 - The sound playing stops in four ways: "Acknowledge", "Pause", unticking "Sound" or pressing a «Listen» key again.
 
+## Severity classes
+
+Each area of the system has a **class**, that is, the severity of the consequence if one of its parameters crosses B2. The classes are decided at design time, reasoning like someone on board who above all wants to save himself and get home.
+
+| Class | Consequence | Areas in the demo |
+|---|---|---|
+| **4** | loss of the lander, no way home | descent module: energy, thermal, attitude and structure, computing |
+| **3** | loss of the link with Earth | descent module: communications |
+| **2** | loss of a robot | robots: energy, thermal, mobility, navigation, communications and computing |
+| **1** | loss of scientific data | module instruments; robot arm and instruments |
+
+The class sets the order of the emergencies: if two arrive together, the higher class opens first, and a class 4 emergency at once takes the screen from a lower class one. A **real no return** is a combination of vital parameters, foreseen at design time, entirely beyond the thresholds: for example, in scenario B, the module battery charge beyond B2 together with the solar array power beyond B1.
+
 ## Scenario A: wheels of Robot 2 and link of the module
 
 | Mission time | Sound | Cause |
